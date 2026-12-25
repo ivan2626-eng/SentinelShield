@@ -43,7 +43,7 @@ No requiere dependencias externas.
 Clona el repositorio o descarga el ZIP desde GitHub:
 
 ```bash
-git clone https://github.com/<TU_USUARIO>/SentinelShield.git
+git clone https://github.com/ivan2626-eng/SentinelShield.git
 cd SentinelShield
 ```
 
