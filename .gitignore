@@ -4,7 +4,10 @@
 *.pyd
 reports/*.json
 reports/*.txt
+reports/*.html
 reports/*.wfw
+backups/
+*_v1.py
 *.log
 .DS_Store
 Thumbs.db
